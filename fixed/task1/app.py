@@ -18,7 +18,7 @@ def login(username, password):
         return row is not None
     finally:
         connection.close()
-if name == 'main':
+if __name__ == "__main__":
     init()
     print("Valid login:", login("alice", "alicepass"))
-    print("SQL Injection attempt:", login("' OR '1'='1' -- ", "x")) 
+    print("SQL Injection attempt:", login("' OR '1'='1' -- ", "x"))
